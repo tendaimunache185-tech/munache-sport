@@ -1,33 +1,24 @@
 <!doctype html>
 <html lang="pt">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#07110d"><meta name="description" content="Munache Sports — resultados, calendário, classificações e notícias desportivas.">
-<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b09">
+<meta name="description" content="Munache Sports — Esporte sem Fronteiras!">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
 <title>Munache Sports</title>
 </head>
 <body>
-<header><div class="brand">⚽ <span>Munache</span> <b>Sports</b></div><button id="lang" aria-label="Mudar idioma">EN</button></header>
+<header><div class="brand">⚽ MUNACHE <span>SPORTS</span></div><button id="lang">EN</button></header>
 <main>
-<section class="hero"><p class="eyebrow" data-pt="O TEU ESPAÇO DESPORTIVO" data-en="YOUR SPORTS HUB">O TEU ESPAÇO DESPORTIVO</p>
-<h1 data-pt="Tudo sobre o desporto, num só lugar." data-en="Everything about sports, in one place.">Tudo sobre o desporto, num só lugar.</h1>
-<p data-pt="Acompanha jogos, tabelas e notícias." data-en="Follow matches, tables and sports news.">Acompanha jogos, tabelas e notícias.</p></section>
-<nav>
-<button class="tab active" data-page="home" data-pt="Início" data-en="Home">Início</button>
-<button class="tab" data-page="matches" data-pt="Jogos" data-en="Matches">Jogos</button>
-<button class="tab" data-page="table" data-pt="Classificação" data-en="Standings">Classificação</button>
-<button class="tab" data-page="news" data-pt="Notícias" data-en="News">Notícias</button>
-</nav>
-<section id="home" class="page">
-<h2 data-pt="Jogo em destaque" data-en="Featured match">Jogo em destaque</h2>
-<article class="match"><small data-pt="PRÓXIMO JOGO • EXEMPLO" data-en="UPCOMING MATCH • SAMPLE">PRÓXIMO JOGO • EXEMPLO</small><div class="teams"><strong>Manchester City</strong><b>VS</b><strong>Liverpool</strong></div><p data-pt="Partida demonstrativa — horário por confirmar" data-en="Sample fixture — time to be confirmed">Partida demonstrativa — horário por confirmar</p></article>
-<h2 data-pt="Explorar" data-en="Explore">Explorar</h2><div class="tiles"><div>📅 <span data-pt="Calendário" data-en="Fixtures">Calendário</span></div><div>🏆 <span data-pt="Classificações" data-en="Standings">Classificações</span></div><div>📰 <span data-pt="Notícias" data-en="News">Notícias</span></div><div>🌍 <span data-pt="Competições" data-en="Competitions">Competições</span></div></div>
-</section>
-<section id="matches" class="page hidden"><h2 data-pt="Calendário de jogos" data-en="Match schedule">Calendário de jogos</h2>
-<article class="match"><small>EXEMPLO</small><div class="teams"><strong>Real Madrid</strong><b>VS</b><strong>Barcelona</strong></div><p>Data e hora por confirmar</p></article>
-<article class="match"><small>EXEMPLO</small><div class="teams"><strong>Sporting CP</strong><b>VS</b><strong>Benfica</strong></div><p>Data e hora por confirmar</p></article></section>
-<section id="table" class="page hidden"><h2 data-pt="Classificação demonstrativa" data-en="Sample standings">Classificação demonstrativa</h2><div class="match"><div class="standing"><b>#</b><b data-pt="Equipa" data-en="Team">Equipa</b><b>PTS</b></div><div class="standing"><span>1</span><span>Equipa A</span><span>34</span></div><div class="standing"><span>2</span><span>Equipa B</span><span>31</span></div><div class="standing"><span>3</span><span>Equipa C</span><span>28</span></div></div></section>
-<section id="news" class="page hidden"><h2 data-pt="Notícias desportivas" data-en="Sports news">Notícias desportivas</h2><article class="match"><b data-pt="Espaço para notícias verificadas" data-en="Space for verified news">Espaço para notícias verificadas</b><p data-pt="Esta área será ligada a fontes editoriais autorizadas numa próxima versão." data-en="This section will be connected to authorized editorial sources in a future version.">Esta área será ligada a fontes editoriais autorizadas numa próxima versão.</p></article></section>
-<p class="notice" data-pt="Protótipo: jogos, equipas e pontos são exemplos fictícios. Ainda não existem resultados em direto nem notícias publicadas." data-en="Prototype: matches, teams and points are fictional examples. There are no live scores or published news yet.">Protótipo: jogos, equipas e pontos são exemplos fictícios. Ainda não existem resultados em direto nem notícias publicadas.</p>
-</main><footer>© Munache Sports</footer><script src="app.js"></script>
+<section class="hero"><p class="tag">ESPORTE SEM FRONTEIRAS!</p><h1>O teu mundo<br>desportivo.</h1><p>Resultados, calendário, classificações e notícias num só lugar.</p></section>
+<nav><button class="active" data-tab="home">Início</button><button data-tab="matches">Jogos</button><button data-tab="table">Classificação</button><button data-tab="news">Notícias</button></nav>
+<section id="home" class="panel"><h2>Bem-vindo à Munache Sports</h2><p>Segue o desporto em Moçambique e no mundo.</p><div class="notice">Versão de demonstração — os exemplos abaixo não são resultados reais.</div><h3>Em destaque</h3><div class="tile">⚽ Futebol • Moçambique e internacional</div></section>
+<section id="matches" class="panel hidden"><h2>Calendário</h2><p class="notice">Ainda sem dados em direto. Os jogos serão adicionados quando uma fonte desportiva autorizada for ligada.</p></section>
+<section id="table" class="panel hidden"><h2>Classificações</h2><p>As tabelas oficiais estarão disponíveis após integração de dados.</p></section>
+<section id="news" class="panel hidden"><h2>Notícias</h2><p>As notícias serão publicadas com fontes autorizadas.</p></section>
+</main>
+<footer>© 2026 Munache Sports • Protótipo de demonstração</footer>
+<script src="app.js"></script>
 </body></html>
