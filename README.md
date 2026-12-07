@@ -7,19 +7,22 @@ Aplicação Flutter inicial para Android e iOS.
 - Alternância de idioma Português / Inglês.
 - Navegação: Início, Jogos, Classificação e Notícias.
 - Conteúdo demonstrativo para mostrar a estrutura.
+- Testes de widgets para idioma e navegação.
 
 ## Importante
-Esta é uma versão de protótipo. Os jogos, datas, equipas e classificações são exemplos fictícios e NÃO são resultados em direto nem dados oficiais. A aplicação ainda não tem API de resultados, sistema editorial, notificações, autenticação, política de privacidade ou publicação nas lojas.
+Esta é uma versão de protótipo. Os jogos, datas, equipas e classificações são exemplos fictícios e **não são resultados em direto nem dados oficiais**. A aplicação ainda não tem API de resultados, sistema editorial, notificações, autenticação, política de privacidade ou publicação nas lojas.
 
 ## Como executar (precisa de um computador)
 1. Instale Flutter e Android Studio: https://docs.flutter.dev/get-started/install
-2. Extraia este ZIP.
-3. Abra a pasta `munache_sports_v1` num terminal.
-4. Execute:
+2. Clone este repositório e abra a pasta `munache-sport` num terminal.
+3. Se ainda não existirem as pastas nativas Android/iOS no projeto, gere-as com:
+   - `flutter create --platforms=android,ios .`
+4. Instale as dependências e execute:
    - `flutter pub get`
    - `flutter run`
 5. Para compilar Android: `flutter build appbundle`
 6. Para iOS, é necessário macOS com Xcode: `flutter build ipa`
+7. Para executar os testes: `flutter test`
 
 ## Próximas etapas antes de publicar
 - Ligar uma fonte licenciada e fiável para resultados e calendário.
